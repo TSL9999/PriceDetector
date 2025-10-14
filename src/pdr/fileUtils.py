@@ -2,7 +2,7 @@ import csv
 import random
 
 fieldnames = ["ID", "name", "price"]
-outputFilePath = "../file/output/"
+
 
 def mkTestFile():
     desiredLen = 4
@@ -16,6 +16,7 @@ def mkTestFile():
                              fieldnames[1]: "product_" + str(serialNum),
                              fieldnames[2]: round(random.uniform(1000, 1500), 2)})
             serialNum += 1
+
 
 def processFile(inputFilePath):
     """
@@ -40,6 +41,7 @@ def processFile(inputFilePath):
     return datalist
     # print(products)
     # print(prices)
+
 
 def writeFile(outputFilePath, dataList):
     """
