@@ -1,35 +1,39 @@
-# Project Title
-a price detector which selects products with abnormal prices based on z score
-
-## Author's words
-This project is to mainly demonstrate my capability of:
-* designing and delivering clean and modular scripts
-* implementing basic data processing and filtering anomalies
-* structuring projects for easy maintenance and execution
+## Project Title
+Price Anomaly Detector
 
 ## Description
-This tool accepts a csv file as input. 
-The file must be named as "productList" with .csv file extension and put under the path "/file/input/".
-The file content must contain a header namely "ID,name,price". 
-Data should be separated with comma, and different data should be in new line.
-See sample under the path: "file/input/productList.csv".
+This tool detects and filters products with abnormal prices. An anomaly is defined as a record whose absolute z score of price is greater than 2.
 
-After running this tool, a csv file listing products with abnormal prices will be produced under the path "/file/output/" and named as "abnormalProducts.csv".
-Abnormal standard is defined by z score. Products with z score larger than 2.0 or less than -2.0 will be listed.
-Sample can be viewed under: "file/output/abnormalProducts.csv".
+### Input
+This tool accepts a csv file named "productList", located in "file/input/".
+
+**Requirements:**
+- File name: `productList.csv`
+- Header: `ID,name,price`
+- Data Format: comma-separated, one product per line
+
+**Example:**
+`file/input/productList.csv`
+
+### Output
+After running this program, a csv file listing all products with abnormal prices will be generated in `/file/output/` with the name `abnormalProducts.csv`.
+
+**Example:**
+`file/output/abnormalProducts.csv`
 
 ## Getting Started
 ### Dependencies
-Windows; python installed version equal to or later than 3.12.0.
+- Python version >= 3.12.0.
+- pipenv (for virtual environment and dependency management)
 
 ### Installing
-* download the project
-* modify the name of your csv file to "productList.csv" and put under the path "file/input/"
+* Download the project
+* Use pipenv to install necessary packages
 
 ### Executing program
-open Windows command line (cmd), change directory to the "src" folder inside the project and run the project
+open a terminal (Windows cmd or Powershell), change directory to the `src/pdr` and run:
 ```
-cd (your directory)/PriceDetector/src
+cd your directory/PriceDetector/src/pdr
 python main.py
 ```
 ## Authors
